@@ -1,0 +1,20 @@
+#!/usr/bin/env python
+# coding: utf-8
+
+# In[ ]:
+
+
+# input variables for Gregorian date
+
+Y = int(input("Year ="))
+M = int(input("Month ="))
+D = float(input("Day ="))
+
+print(f"JD {367*Y -7*int((Y+int((M+9)/12))/4) - 3*int((int((Y+int((M-9)/7))/100) + 1)/4) + int((275*M)/9) + D + 1721029-0.5} Days")
+
+
+# In[ ]:
+
+
+
+
