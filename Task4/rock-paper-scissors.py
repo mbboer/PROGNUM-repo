@@ -28,6 +28,6 @@ elif Input != Output:
         print("You won! :)")
     elif Input == 'S' and Output == 'P':
         print("You won! :)")
-else:
-    print("You lost :(")
+    else:
+        print("You lost :(")
 
